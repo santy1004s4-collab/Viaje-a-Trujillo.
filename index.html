@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi viaje a Trujillo</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f4eee4;
+    color: #29231f;
+}
+
+/* PORTADA */
+header {
+    min-height: 90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("imagenes/foto33.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+header h1 {
+    font-size: clamp(55px, 10vw, 110px);
+    line-height: .95;
+    margin: 25px 0;
+}
+
+header p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.subtitulo {
+    color: #e5b96c;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-family: Arial;
+}
+
+/* MENU */
+nav {
+    background: #29231f;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #e5b96c;
+}
+
+/* INTRODUCCION */
+.intro {
+    max-width: 900px;
+    margin: auto;
+    padding: 90px 25px;
+    text-align: center;
+}
+
+.intro h2 {
+    font-size: 45px;
+    margin: 20px 0;
+    font-weight: normal;
+}
+
+.intro p {
+    font-family: Arial;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #655b50;
+    margin-bottom: 20px;
+}
+
+/* GALERIAS */
+.galeria {
+    padding: 65px 7%;
+}
+
+.galeria:nth-child(even) {
+    background: #e9dfd1;
+}
+
+.galeria h2 {
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.galeria h2 span {
+    color: #a64f32;
+}
+
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.fotos figure {
+    background: white;
+    padding: 9px;
+    box-shadow: 0 5px 20px #00000015;
+    transition: .3s;
+}
+
+.fotos figure:hover {
+    transform: translateY(-7px);
+}
+
+.fotos img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.fotos figcaption {
+    font-family: Arial;
+    font-size: 13px;
+    padding: 12px 5px;
+    color: #62584e;
+}
+
+/* FRASE FINAL */
+.final {
+    background: #29231f;
+    color: white;
+    text-align: center;
+    padding: 100px 25px;
+}
+
+.final h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.final p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 25px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+footer {
+    background: #1c1815;
+    color: #c9bda9;
+    text-align: center;
+    padding: 25px;
+    font-family: Arial;
+    font-size: 13px;
+}
+
+/* CELULARES */
+@media(max-width: 800px) {
+    .fotos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .fotos {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h2,
+    .galeria h2 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<header>
+    <div>
+        <div class="subtitulo">Mi viaje de estudios</div>
+        <h1>TRUJILLO<br>EN MI<br>MEMORIA.</h1>
+        <p>
+            Un viaje lleno de aventuras, risas,
+            paisajes increíbles, historia y momentos
+            inolvidables junto a mi aula.
+        </p>
+    </div>
+</header>
+
+<!-- MENU -->
+<nav>
+    <a href="#inicio">Mi viaje</a>
+    <a href="#promocion">Mis compañeros</a>
+    <a href="#chan">Chan Chan / Huaca del sol y la luna</a>
+    <a href="#cultura">Cultura</a>
+    <a href="#arte">Trujillo</a>
+</nav>
+
+<!-- INTRODUCCION -->
+<section class="intro" id="inicio">
+    <p style="color:#a64f32;letter-spacing:4px">
+        UNA EXPERIENCIA INOLVIDABLE
+    </p>
+
+    <h2>Más que un viaje, una aventura.</h2>
+
+    <p>
+        Hace poco tuve la oportunidad de realizar
+        un viaje a Trujillo, junto a mi aula.
+        Fue una experiencia increíble que me permitió
+        conocer nuevos lugares, compartir momentos
+        especiales y crear recuerdos que siempre
+        llevaré conmigo.
+    </p>
+
+    <p>
+        Durante nuestro recorrido visitamos lugares
+        históricos como las ruinas de Chan Chan y la
+        Huaca del Sol y de la Luna. También disfrutamos
+        de sus paisajes, su cultura y el arte urbano
+        que encontramos por las calles.
+    </p>
+
+    <p>
+        Sin duda, fue una experiencia que recordaré
+        con mucho cariño.
+    </p>
+</section>
+
+<!-- PROMOCION -->
+<section class="galeria" id="promocion">
+    <h2><span>01.</span> Momentos con mi aula</h2>
+
+    <div class="fotos">
+
+        <figure>
+            <img src="imagenes/foto18.jpg">
+            <figcaption>El comienzo de nuestra aventura.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto3.jpg">
+            <figcaption>Fila para museo de la cultura chimu.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto11.jpg">
+            <figcaption>Esperando el desayuno.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto25.jpg">
+            <figcaption>Las ocurrencias de mis compañeros.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto15.jpg">
+            <figcaption>Las risas nunca faltaron.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto2.jpg">
+            <figcaption>Los dormilones  .</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto1.jpeg">
+            <figcaption>Que buen sueño!!</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto16.jpg">
+            <figcaption>Recuerdos que nos harán reír.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto4.jpg">
+            <figcaption>Un buen desayuno.</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<!-- CHAN CHAN -->
+<section class="galeria" id="chan">
+    <h2><span>02.</span> Conociendo Chan Chan y las Huacas</h2>
+
+    <div class="fotos">
+
+        <figure>
+            <img src="imagenes/foto13.jpg">
+            <figcaption>Visitando la impresionante ciudadela.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto27.jpg">
+            <figcaption>Las antiguas construcciones de adobe.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto32.jpg">
+            <figcaption>Arquitectura y cultura ancestral.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto28.jpg">
+            <figcaption>Un paisaje lleno de historia.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto19.jpg">
+            <figcaption>Recorriendo este lugar histórico.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto12.jpg">
+            <figcaption>La belleza del paisaje arqueológico.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto30.jpg">
+            <figcaption>Los detalles de sus construcciones.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto31.jpg">
+            <figcaption>Estatuas con historia.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto33.jpg">
+            <figcaption>Descubriendo la historia de nuestros antepasados.</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<!-- CULTURA -->
+<section class="galeria" id="cultura">
+    <h2><span>03.</span> Historia y cultura</h2>
+
+    <div class="fotos">
+
+        <figure>
+            <img src="imagenes/foto20.jpg">
+            <figcaption>Conociendo espacios culturales.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto7.jpg">
+            <figcaption>Objetos que cuentan historias.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto23.jpg">
+            <figcaption>Descubriendo nuestro pasado.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto29.jpg">
+            <figcaption>Detalles de la cultura antigua.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto8.jpg">
+            <figcaption>Una experiencia de aprendizaje.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto14.jpg">
+            <figcaption>El arte de nuestros antepasados.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto10.jpg">
+            <figcaption>Conociendo piezas arqueológicas.</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<!-- ARTE URBANO Y CIUDAD -->
+<section class="galeria" id="arte">
+    <h2><span>04.</span> Trujillo y sus paisajes</h2>
+
+    <div class="fotos">
+
+        <figure>
+            <img src="imagenes/foto17.jpg">
+            <figcaption>Trujillo al caer la noche.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto26.jpg">
+            <figcaption>Una vista nocturna inolvidable.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto22.jpg">
+            <figcaption>El arte urbano de la ciudad.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto24.jpg">
+            <figcaption>Colores que llenan de vida las calles.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto21.jpg">
+            <figcaption>Expresiones artísticas urbanas.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto5.jpg">
+            <figcaption>Descubriendo nuevos rincones.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto6.jpg">
+            <figcaption>Una visita a la iglesia.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagenes/foto9.jpeg">
+            <figcaption>Conociendo otros espacios de Trujillo.</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<!-- REFLEXION FINAL -->
+<section class="final">
+    <h2>Un viaje para toda la vida</h2>
+
+    <p>
+        "Me llevo muchos recuerdos, nuevas experiencias
+        y momentos que nunca olvidaré. Porque al final,
+        lo más bonito de un viaje no solamente son
+        los lugares que visitas, sino las personas
+        con quienes compartes cada aventura."
+    </p>
+
+    <br><br>
+
+    <div style="color:#e5b96c;letter-spacing:4px">
+        TRUJILLO · PERÚ
+    </div>
+</section>
+
+<footer>
+    Mi viaje de estudios · Trujillo
+    <br><br>
+    Una experiencia que siempre recordaré.
+</footer>
+
+</body>
+</html>
